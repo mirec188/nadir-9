@@ -1,0 +1,16 @@
+{
+  "name": "NADIR 9 · Skirmish",
+  "short_name": "NADIR 9",
+  "description": "Buduj kolóniu, spravuj ťažbu a veď svoje jednotky na štyroch bojiskách.",
+  "lang": "sk",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#091219",
+  "theme_color": "#09131b",
+  "icons": [
+    {"src":"assets/nadir192.png","sizes":"192x192","type":"image/png"},
+    {"src":"assets/nadir512.png","sizes":"512x512","type":"image/png"}
+  ]
+}
